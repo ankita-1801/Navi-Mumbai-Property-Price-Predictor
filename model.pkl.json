@@ -1,0 +1,229 @@
+{
+  "_duxport_model_version": "2.0",
+  "format": "pkl",
+  "model_info": {
+    "model_id": "gradient_boost_reg",
+    "model_name": "Gradient Boosting Regressor",
+    "task_type": "regression",
+    "target_column": "actual_price",
+    "features": [
+      "location",
+      "area_sqft",
+      "bhk",
+      "bathrooms",
+      "floor",
+      "total_floors",
+      "age_of_property",
+      "parking",
+      "lift"
+    ],
+    "metrics": {
+      "r2_score": 0.8648934237619785,
+      "mse": 10386737488281.861,
+      "rmse": 3222846.1781912367,
+      "mae": 2379485.454264518
+    },
+    "feature_importance": [
+      {
+        "name": "area_sqft",
+        "importance": 0.6485520382842964
+      },
+      {
+        "name": "age_of_property",
+        "importance": 0.10573281637717123
+      },
+      {
+        "name": "bhk",
+        "importance": 0.078263913505849
+      },
+      {
+        "name": "floor",
+        "importance": 0.05890597305919888
+      },
+      {
+        "name": "total_floors",
+        "importance": 0.04431404643743356
+      },
+      {
+        "name": "location",
+        "importance": 0.0323963133640553
+      },
+      {
+        "name": "bathrooms",
+        "importance": 0.022935129386742293
+      },
+      {
+        "name": "lift",
+        "importance": 0.005149769585253458
+      },
+      {
+        "name": "parking",
+        "importance": 0.003750000000000001
+      }
+    ],
+    "training_time_ms": 19734
+  },
+  "configuration": {
+    "epochs": 50,
+    "learning_rate": 0.01,
+    "batch_size": 32,
+    "test_split": 20
+  },
+  "dataset_info": {
+    "rows": 2450,
+    "columns": 10,
+    "file_name": "navi_mumbai_real_estate_uncleaned_2500_cleaned.csv"
+  },
+  "all_model_results": [
+    {
+      "model_id": "gradient_boost_reg",
+      "model_name": "Gradient Boosting Regressor",
+      "metrics": {
+        "r2_score": 0.8648934237619785,
+        "mse": 10386737488281.861,
+        "rmse": 3222846.1781912367,
+        "mae": 2379485.454264518
+      },
+      "feature_importance": [
+        {
+          "name": "area_sqft",
+          "importance": 0.6485520382842964
+        },
+        {
+          "name": "age_of_property",
+          "importance": 0.10573281637717123
+        },
+        {
+          "name": "bhk",
+          "importance": 0.078263913505849
+        },
+        {
+          "name": "floor",
+          "importance": 0.05890597305919888
+        },
+        {
+          "name": "total_floors",
+          "importance": 0.04431404643743356
+        },
+        {
+          "name": "location",
+          "importance": 0.0323963133640553
+        },
+        {
+          "name": "bathrooms",
+          "importance": 0.022935129386742293
+        },
+        {
+          "name": "lift",
+          "importance": 0.005149769585253458
+        },
+        {
+          "name": "parking",
+          "importance": 0.003750000000000001
+        }
+      ],
+      "training_time_ms": 19734
+    },
+    {
+      "model_id": "random_forest_reg",
+      "model_name": "Random Forest Regressor",
+      "metrics": {
+        "r2_score": 0.42986071126976166,
+        "mse": 43831227825386.91,
+        "rmse": 6620515.676696711,
+        "mae": 4832522.288514116
+      },
+      "feature_importance": [
+        {
+          "name": "age_of_property",
+          "importance": 0.23048110691980958
+        },
+        {
+          "name": "area_sqft",
+          "importance": 0.2073766229889456
+        },
+        {
+          "name": "floor",
+          "importance": 0.15253679099170345
+        },
+        {
+          "name": "bhk",
+          "importance": 0.09371476744518595
+        },
+        {
+          "name": "location",
+          "importance": 0.08567856101794087
+        },
+        {
+          "name": "total_floors",
+          "importance": 0.08485948887364726
+        },
+        {
+          "name": "bathrooms",
+          "importance": 0.07789802854631668
+        },
+        {
+          "name": "lift",
+          "importance": 0.04197661006397736
+        },
+        {
+          "name": "parking",
+          "importance": 0.025478023152473172
+        }
+      ],
+      "training_time_ms": 10182
+    },
+    {
+      "model_id": "neural_net_reg",
+      "model_name": "Neural Network (MLP)",
+      "metrics": {
+        "r2_score": 0.8515656249249574,
+        "mse": 11411353400188.967,
+        "rmse": 3378069.4782951055,
+        "mae": 2690581.9419214614
+      },
+      "feature_importance": [
+        {
+          "name": "age_of_property",
+          "importance": 0.23048110691980958
+        },
+        {
+          "name": "area_sqft",
+          "importance": 0.2073766229889456
+        },
+        {
+          "name": "floor",
+          "importance": 0.15253679099170345
+        },
+        {
+          "name": "bhk",
+          "importance": 0.09371476744518595
+        },
+        {
+          "name": "location",
+          "importance": 0.08567856101794087
+        },
+        {
+          "name": "total_floors",
+          "importance": 0.08485948887364726
+        },
+        {
+          "name": "bathrooms",
+          "importance": 0.07789802854631668
+        },
+        {
+          "name": "lift",
+          "importance": 0.04197661006397736
+        },
+        {
+          "name": "parking",
+          "importance": 0.025478023152473172
+        }
+      ],
+      "training_time_ms": 37827
+    }
+  ],
+  "python_reconstruction_script": "\"\"\"\nAuto-generated by Duxport ML Dashboard\nReconstructs the trained model in scikit-learn and saves as .pkl / .joblib\n\nUsage:\n  pip install scikit-learn pandas numpy joblib\n  python load_model.py\n\"\"\"\n\nimport json\nimport numpy as np\nimport pandas as pd\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.preprocessing import LabelEncoder, StandardScaler\nimport joblib\nimport pickle\n\n# ── Configuration ──\nTASK_TYPE = \"regression\"\nTARGET_COLUMN = \"actual_price\"\nFEATURES = [\"location\",\"area_sqft\",\"bhk\",\"bathrooms\",\"floor\",\"total_floors\",\"age_of_property\",\"parking\",\"lift\"]\nBEST_MODEL = \"gradient_boost_reg\"\nTEST_SPLIT = 0.2\n\n# Best model metrics from browser training:\n# r2_score: 0.8649, mse: 10386737488281.8613, rmse: 3222846.1782, mae: 2379485.4543\n\nprint(f\"Setting up {BEST_MODEL} for {TASK_TYPE} task...\")\nprint(f\"Target: {TARGET_COLUMN}, Features: {len(FEATURES)}\")\n\n\nfrom sklearn.linear_model import LinearRegression, Ridge\nfrom sklearn.tree import DecisionTreeRegressor\nfrom sklearn.ensemble import RandomForestRegressor, GradientBoostingRegressor\nfrom sklearn.neighbors import KNeighborsRegressor\nfrom sklearn.svm import SVR\nfrom sklearn.neural_network import MLPRegressor\n\nMODELS = {\n    \"linear_regression\": LinearRegression(),\n    \"ridge_regression\": Ridge(alpha=1.0),\n    \"decision_tree_reg\": DecisionTreeRegressor(max_depth=10, random_state=42),\n    \"random_forest_reg\": RandomForestRegressor(n_estimators=100, random_state=42),\n    \"gradient_boost_reg\": GradientBoostingRegressor(n_estimators=100, random_state=42),\n    \"knn_reg\": KNeighborsRegressor(n_neighbors=5),\n    \"svr\": SVR(),\n    \"neural_net_reg\": MLPRegressor(hidden_layer_sizes=(64, 32), max_iter=50, random_state=42),\n}\n\n# Load your CSV:\ndf = pd.read_csv(\"navi_mumbai_real_estate_uncleaned_2500_cleaned.csv\")\nX = df[FEATURES]\ny = df[TARGET_COLUMN]\n\n# Encode categoricals\nfor col in X.select_dtypes(include=['object']).columns:\n    X[col] = LabelEncoder().fit_transform(X[col].astype(str))\n\n\n# Scale features\nscaler = StandardScaler()\nX = pd.DataFrame(scaler.fit_transform(X), columns=X.columns)\n\n# Train/test split\nX_train, X_test, y_train, y_test = train_test_split(X, y, test_size=TEST_SPLIT, random_state=42)\n\n# Train the best model\nmodel = MODELS.get(BEST_MODEL, list(MODELS.values())[0])\nprint(f\"\\nTraining {model.__class__.__name__}...\")\nmodel.fit(X_train, y_train)\nscore = model.score(X_test, y_test)\nprint(f\"Test Score: {score:.4f}\")\n\n# Save as .pkl\nwith open(\"model.pkl\", \"wb\") as f:\n    pickle.dump({\"model\": model, \"scaler\": scaler, \"features\": FEATURES, \"target\": TARGET_COLUMN}, f)\nprint(\"Saved: model.pkl\")\n\n# Save as .joblib\njoblib.dump({\"model\": model, \"scaler\": scaler, \"features\": FEATURES, \"target\": TARGET_COLUMN}, \"model.joblib\")\nprint(\"Saved: model.joblib\")\n\nprint(\"\\nDone! Load with: pickle.load(open('model.pkl','rb')) or joblib.load('model.joblib')\")\n",
+  "exported_at": "2026-02-23T10:49:53.127Z",
+  "_note": "This is a Duxport model package. Use the included python_reconstruction_script to reconstruct a scikit-learn model from your CSV data."
+}
